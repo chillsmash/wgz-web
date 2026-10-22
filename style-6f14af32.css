@@ -130,6 +130,15 @@
     text-shadow: 0 0 14px rgba(180, 97, 255, 0.48);
 }
 
+.gunz-daily-bounty-reward {
+    margin: -2px 0 6px;
+    color: #ffe08a;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-shadow: 0 0 12px rgba(255, 190, 70, 0.45);
+}
+
 .gunz-daily-bounty-code {
     display: block;
     width: 100%;
